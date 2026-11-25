@@ -1,6 +1,24 @@
 {
-  "universe_usage_history": [],
-  "assignment_cast_snapshots": {},
-  "transaction_id": "e45f1592-0221-4804-8515-8857ba2c19de",
-  "registry_revision": 1
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "assignment_id": "8b849a36-1731-4efb-9dc8-509912df26fd",
+      "used_at": "2026-11-25T21:45:20.654+01:00"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "8b849a36-1731-4efb-9dc8-509912df26fd": {
+      "universe": "descriptive",
+      "agents": {
+        "lead": "Lead",
+        "extension-engineer": "Extension Engineer",
+        "dotnet-engineer": ".NET Engineer",
+        "tester": "Tester",
+        "docs": "Docs"
+      },
+      "created_at": "2026-11-25T21:45:20.654+01:00"
+    }
+  },
+  "transaction_id": "8b849a36-1731-4efb-9dc8-509912df26fd",
+  "registry_revision": 2
 }

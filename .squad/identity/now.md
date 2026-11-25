@@ -1,9 +1,9 @@
 ---
-updated_at: 2026-11-25T15:10:26.789Z
-focus_area: Initial setup
+updated_at: 2026-11-25T20:45:20.654Z
+focus_area: Visual Studio extension compatibility
 active_issues: []
 ---
 
 # What We're Focused On
 
-Getting started. Updated by coordinator at session start.
+Update the legacy VSIX project so it is compatible with the latest Visual Studio version.

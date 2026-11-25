@@ -6,6 +6,11 @@ How to decide who handles what.
 
 | Work Type | Route To | Examples |
 |-----------|----------|----------|
+| Visual Studio extension and VSIX compatibility | Extension Engineer | Visual Studio SDK, VSIX manifests, package installation |
+| C# and .NET project changes | .NET Engineer | Framework targets, compiler and dependency upgrades |
+| Tests and build verification | Tester | Regression tests, supported-version verification |
+| User and contributor documentation | Docs | README, installation, compatibility notes |
+| Architecture and cross-cutting review | Lead | Design decisions, scope and material-risk review |
 
 Preset installation adds concrete routes for the configured team. Add or edit rows
 here only when their agent names also exist in the casting registry.

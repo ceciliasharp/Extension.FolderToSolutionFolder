@@ -2,6 +2,9 @@
 
 - **Project:** Extension.FolderToSolutionFolder
 - **Created:** 2026-11-25
+- **Stack:** C# VSIX extension using the Visual Studio SDK and .NET Framework.
+- **Purpose:** Create solution folders from filesystem folders without moving files.
+- **Requested by:** Cecilia Wirén
 
 ## Core Context
 

@@ -12,6 +12,15 @@
 
 | Name | Role | Charter | Status |
 |------|------|---------|--------|
+| Lead | Lead | .squad/agents/lead/charter.md | Active |
+| Extension Engineer | Visual Studio Extension Engineer | .squad/agents/extension-engineer/charter.md | Active |
+| .NET Engineer | .NET Engineer | .squad/agents/dotnet-engineer/charter.md | Active |
+| Tester | Tester | .squad/agents/tester/charter.md | Active |
+| Docs | Documentation Engineer | .squad/agents/docs/charter.md | Active |
+| Scribe | Durable Decision Merger | .squad/agents/scribe/charter.md | 📋 Scribe |
+| Ralph | Work Monitor | .squad/agents/ralph/charter.md | 🔄 Ralph |
+| Rai | RAI Reviewer | .squad/agents/rai/charter.md | 🛡️ RAI |
+| Fact Checker | Fact Checker | .squad/agents/fact-checker/charter.md | 🔍 Verifier |
 
 
 ## Coding Agent
@@ -51,3 +60,7 @@
 
 - **Project:** Extension.FolderToSolutionFolder
 - **Created:** 2026-11-25
+- **Requested by:** Cecilia Wirén
+- **Stack:** C# Visual Studio VSIX extension using the Visual Studio SDK and .NET Framework.
+- **Purpose:** Create solution folders from selected filesystem folders without moving files.
+- **Current task context:** Update the legacy extension so it installs and runs on the latest Visual Studio release.
